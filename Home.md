@@ -9,12 +9,17 @@
 * [Passive](Creatures#Passive)
 * [Neutral](Creatures#Neutral)
 * [Hostile](Creatures#Hostile)
+<br />
+
 ## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/ancient_skull.png" width="75"> 
 ### [Blocks](Blocks) 
 * [Decorative](Blocks#Decorative)
 * [Functional](Blocks#Functional)
+<br />
+
 ## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/spyglass_thumbnail.png" width="75"> 
 ### [Items](Items) 
 * [Tools](Items#Tools)
 * [Foods](Items#Foods)
 * [Miscellaneous](Items#Miscellaneous)
+<br />
