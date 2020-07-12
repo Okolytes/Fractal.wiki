@@ -4,18 +4,17 @@
 <br />
 <br />
 
-<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/firefly_thumbnail.png" width="75">
-
-| [Creatures](Mobs) |
-| --- | 
-
-<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/spyglass_1.png" width="75">
-
-
-| [Items](Items) |
-| --- | 
-
-<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/Fractalite5.png" width="60"> 
-
-| [World](World) |
-| --- |
+## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/firefly_thumbnail.png" width="75"> 
+### [Creatures](Creatures) 
+* [Passive](Creatures#Passive)
+* [Neutral](Creatures#Neutral)
+* [Hostile](Creatures#Hostile)
+## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/ancient_skull.png" width="75"> 
+### [Blocks](Blocks) 
+* [Decorative](Blocks#Decorative)
+* [Functional](Blocks#Functional)
+## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/spyglass_thumbnail.png" width="75"> 
+### [Items](Items) 
+* [Tools](Items#Tools)
+* [Foods](Items#Foods)
+* [Miscellaneous](Items#Miscellaneous)
