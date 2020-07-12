@@ -15,7 +15,7 @@
 | [Items](Items) |
 | --- | 
 
-<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/en_US/uploads/images/fractalite.png" width="60"> 
+<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/Fractalite5.png" width="60"> 
 
 | [World](World) |
 | --- |
