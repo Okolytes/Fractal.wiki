@@ -1,4 +1,3 @@
-# Mobs
 
 ## Neutral Mobs
 
