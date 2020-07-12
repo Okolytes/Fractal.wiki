@@ -5,7 +5,7 @@
 # Blocks
 * [Decorative](Blocks#Decorative)
 * [Functional](Blocks#Functional)
-# Mobs
-* [Passive](Mobs#Passive)
-* [Neutral](Mobs#Neutral)
-* [Hostile](Mobs#Hostile)
+# Creatures
+* [Passive](Creatures#Passive)
+* [Neutral](Creatures#Neutral)
+* [Hostile](Creatures#Hostile)
