@@ -1,14 +1,14 @@
 # [**Home**](Home)
 
 
-## [Items](Items)
+### [Items](Items)
 * [Tools](Items#Tools)
 * [Foods](Items#Foods)
 * [Miscellaneous](Items#Miscellaneous)
-## [Blocks](Blocks)
+### [Blocks](Blocks)
 * [Decorative](Blocks#Decorative)
 * [Functional](Blocks#Functional)
-## [Creatures](Creatures)
+### [Creatures](Creatures)
 * [Passive](Creatures#Passive)
 * [Neutral](Creatures#Neutral)
 * [Hostile](Creatures#Hostile)
