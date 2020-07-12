@@ -1,7 +1,7 @@
 # Items
-* Tools
-* Miscellaneous
+* [Tools](#Tools)
 * Foods
+* Miscellaneous
 # Blocks
 * Decorative
 * Functional
