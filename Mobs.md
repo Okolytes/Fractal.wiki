@@ -1,16 +1,11 @@
 
-## Neutral Mobs
+# Passive
 
 
-todo
+
+# Neutral
 
 
-## Passive Mobs
-
-todo
+# Hostile
 
 
-## Hostile Mobs
-
-
-todo
