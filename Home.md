@@ -2,6 +2,6 @@
 
 <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/en_US/uploads/images/firefly_thumbnail.png" width="75">                                  <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/en_US/uploads/images/spyglass_1.png" width="75">                                         <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/en_US/uploads/images/fractalite.png" width="60"> 
 
-| [Creatures](Mobs) | [Items](Blocks) | [World](World) |
+| [Creatures](Creatures) | [Items](Blocks) | [World](World) |
 | --- | --- | --- |
 
