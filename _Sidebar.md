@@ -1,3 +1,4 @@
+# [Home](Home)
 # Items
 * [Tools](Items#Tools)
 * [Foods](Items#Foods)
