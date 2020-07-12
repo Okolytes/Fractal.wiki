@@ -1,3 +1,11 @@
 # Items
 * Tools
 * Miscellaneous
+* Foods
+# Blocks
+* Decorative
+* Functional
+# Mobs
+* Passive
+* Neutral
+* Hostile
