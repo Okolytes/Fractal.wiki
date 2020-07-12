@@ -1,5 +1,5 @@
 # Items
-* [Tools](#Tools)
+* [Tools](Items#Tools)
 * Foods
 * Miscellaneous
 # Blocks
