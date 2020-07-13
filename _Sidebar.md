@@ -2,8 +2,6 @@
 
 ***
 
-<br/>
-
 ## [<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/firefly_thumbnail.png" width="75">](Creatures)
 ### [Creatures](Creatures) 
 * [Passive](Creatures#Passive)
