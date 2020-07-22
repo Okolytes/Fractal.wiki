@@ -17,7 +17,7 @@ We are a shameless Quark ripoff. Fractal aims to add onto every facet of Minecra
 * [Functional](Blocks#Functional)
 <br />
 
-## <img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/spyglass_thumbnail.png" width="75"> 
+## <img src="https://github.com/OK-Obelisk/Fractal/blob/0934293ed805f86eb06b51a57e8dd713935f2979/docs/images/spyglass_thumbnail.png" width="75"> 
 ### [Items](Items) 
 * [Tools](Items#Tools)
 * [Foods](Items#Foods)
