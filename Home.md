@@ -1,6 +1,8 @@
 [<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/logo_1.png" width="690">](https://github.com/OK-Obelisk/Fractal/wiki)
 
-We are a shameless Quark ripoff. Fractal aims to add onto every facet of Minecraft's gameplay, enhancing the game as a whole but keeping the vanilla feel you know and love!
+Fractal aims to add onto every facet (or as we like to call it—*fractal*) of Minecraft's gameplay. With immersive approaches to features such as XP storage & zooming, the mod enhances the game as a whole but keeps the vanilla feel you know and love!
+<br /> 
+*The mod is a W.I.P, how did you even get here?*
 <br />
 <br />
 
