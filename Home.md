@@ -1,4 +1,4 @@
-[<img src="https://github.com/OK-Obelisk/Fractal/blob/master/docs/images/logo_1.png" width="690">](https://github.com/OK-Obelisk/Fractal/wiki)
+[<img src="https://raw.githubusercontent.com/Okolytes/Fractal/master/docs/images/fractal_logo.png" width="690">](https://github.com/OK-Obelisk/Fractal/wiki)
 
 Fractal aims to add onto every facet (or as we like to call it—*fractal*) of Minecraft's gameplay. With immersive approaches to features such as XP storage & zooming, the mod enhances the game as a whole but keeps the vanilla feel you know and love!
 <br /> 
