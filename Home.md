@@ -1,8 +1,9 @@
 [<img src="https://raw.githubusercontent.com/Okolytes/Fractal/master/docs/images/fractal_logo.png" width="690">](https://github.com/OK-Obelisk/Fractal/wiki)
 
-Fractal aims to add onto every facet (or as we like to call it—*fractal*) of Minecraft's gameplay. With immersive approaches to features such as XP storage & zooming, the mod enhances the game as a whole but keeps the vanilla feel you know and love!
+Fractal's end goal is to add onto every facet (or as we like to call it—*fractal*) of Minecraft's gameplay. With immersive approaches to features such as XP storage & zooming, the mod enhances the game as a whole but keeps the vanilla feel you know and love!
 <br /> 
-*The mod is a W.I.P, how did you even get here?*
+
+*The mod is a W.I.P. How did you even get here?*
 <br />
 <br />
 
